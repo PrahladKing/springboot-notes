@@ -1,0 +1,18 @@
+this is a notes application
+
+
+apis list
+--------
+1) get all notes list
+2) get note details
+3) add note
+4) edit note
+5) delete note
+
+
+note data
+--------
+1) note_id
+2) note_text
+3) note_description
+4) note_title
